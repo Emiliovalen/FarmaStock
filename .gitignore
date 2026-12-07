@@ -1,0 +1,7 @@
+/target/
+
+# Base de datos local y su diario de transacciones
+farmastock.db
+farmastock.db-journal
+farmastock.db-wal
+farmastock.db-shm
